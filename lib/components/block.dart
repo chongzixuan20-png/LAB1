@@ -19,7 +19,7 @@ class Block extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       padding: const EdgeInsets.all(16),
-      decoration: BoxDecoration(color: colour),
+      decoration: const BoxDecoration(color: Colors.yellowAccent),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
